@@ -1,0 +1,6 @@
+{
+  "name": "Tetris Neon Arcade",
+  "description": "Um jogo de Tetris clássico com bloco coloridos, pontuação crescente, e sistema de ranking de recordes por nome com 3 letras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
